@@ -184,8 +184,6 @@ Critical path: ITCM register → (MIPS core) → Basic Timer register. Worst-cas
 ## Project Structure
 
 ```
-207339334_211619226/
-│
 ├── DUT/                        # VHDL source files
 │   ├── MCU_top.vhd             # Top-level SoC integration
 │   ├── MIPS.vhd                # Single-cycle MIPS core
